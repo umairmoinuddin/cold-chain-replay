@@ -2,6 +2,8 @@
 
 A temperature reading arrives out of order and invalidates an alert that an operator has already seen. I replay the shipment in event time and keep the earlier assessment in the history so the operator can see why the recommendation changed.
 
+![BOX-7 event time in minutes versus synthetic temperature with a late reading at minute ten](preview.png)
+
 [Replay the ten readings](events.json) or inspect the [ordering tests](test_replay.py). Across 100 shuffled sequences, the final hot window for BOX-7 stayed at minutes 15–25.
 
 ## Quick start
