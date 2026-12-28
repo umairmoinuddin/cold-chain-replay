@@ -1,0 +1,8 @@
+{
+  "orders": 5040,
+  "baseline_window": 486,
+  "replay_window": 5040,
+  "baseline_action": 2466,
+  "replay_action": 5040,
+  "baseline_false_gap": 1868
+}
