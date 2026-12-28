@@ -1,5 +1,11 @@
 # Cold-chain replay | When should an assistant withdraw an alert?
 
+[Replay delayed sensor evidence](https://umairmoinuddin.github.io/cold-chain-replay/) · [Project walkthroughs](https://github.com/umairmoinuddin/umairmoinuddin/blob/main/PROJECTS.md)
+
+**Event-time processing · Deterministic graders · Agent evaluation**
+
+Inspect how a delayed reading invalidates an alert. Across the 5,040 permutations of one fixture, the simple baseline chose the right action with the wrong evidence 1,980 times.
+
 A dispatcher has already asked a reviewer to investigate shipment BOX-7. Two high readings, recorded at minutes 5 and 15, triggered the alert. Then a package of delayed sensor data arrives. At minute 10 the reading was low.
 
 **What should the next shift see?** Keeping the alert sends someone to investigate a window the evidence no longer supports. Deleting it leaves no explanation for the earlier call. I built this replay to keep both decisions and show exactly which observation changed the recommendation.
