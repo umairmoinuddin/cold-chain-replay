@@ -1,5 +1,7 @@
 # Cold-chain replay | When should an assistant withdraw an alert?
 
+[![A late reading breaks the alert window. Minute 5 High, Minute 10 · late Low, Minute 15 High. Replay withdraws the alert and preserves the original decision.](story.png)](https://umairmoinuddin.github.io/cold-chain-replay/)
+
 [Replay delayed sensor evidence](https://umairmoinuddin.github.io/cold-chain-replay/) · [Project walkthroughs](https://github.com/umairmoinuddin/umairmoinuddin/blob/main/PROJECTS.md)
 
 **Event-time processing · Deterministic graders · Agent evaluation**
