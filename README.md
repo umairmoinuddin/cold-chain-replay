@@ -1,6 +1,8 @@
-# Cold-chain incident replay for an operations assistant
+# Correcting shipment alerts when readings arrive late
 
-A transport operator saw a temperature alert. A late sensor message now contradicts it. Should an assistant repeat the old alert?
+A temperature reading arrives out of order and invalidates an alert that an operator has already seen. I replay the shipment in event time and keep the earlier assessment in the history so the operator can see why the recommendation changed.
+
+[Replay the ten readings](events.json) or inspect the [ordering tests](test_replay.py). Across 100 shuffled sequences, the final hot window for BOX-7 stayed at minutes 15–25.
 
 ## Quick start
 
@@ -39,6 +41,6 @@ The test reorders the ten messages 100 times with seed 42. All permutations prod
 
 A production design would persist immutable raw events, quarantine conflicts, enforce device identity, use a bounded event-time buffer and reconcile later corrections from durable storage. Have the assistant cite the assessment revision before a human acts. This local prototype uses a deterministic brief and keeps state only in memory.
 
-## Provenance
+## Project notes
 
-Independent, AI-assisted portfolio prototype inspired by the **Cold Chain Logistic - AI Assistant (FDE)** topic in Krish Naik Academy. All examples are synthetic. The implementation contains no downloaded course code, customer records or employer assets.
+An independent, AI-assisted prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
