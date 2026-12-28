@@ -16,6 +16,14 @@ A dispatcher has already asked a reviewer to investigate shipment BOX-7. Two hig
 
 [![Arrival 5. Discarding the late reading preserves a stale alert. Replay withdraws it.](dispatch.png)](walkthrough.html)
 
+## My engineering decisions
+
+- **Design** — I designed the replay to answer two questions. Does the alert still stand, and which readings support it?
+- **Implementation** — I implemented [event replay](replay.py) and compared the result across every arrival order of one seven-event fixture.
+- **AI assistance** — I used AI to help build the synthetic replay prototype and summarize the experiment.
+- **What failed** — The baseline chose the right action with the wrong evidence in [1,980 of 5,040 orders](study.json). A delayed reading can invalidate an earlier alert.
+- **Before production** — I’d persist each correction alongside the original alert and require acknowledgement when an operator has already acted.
+
 ## How the evidence changes
 
 | Arrival | What the dispatcher knows | What the assistant should say |
