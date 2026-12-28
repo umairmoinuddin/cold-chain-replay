@@ -43,4 +43,4 @@ A production design would persist immutable raw events, quarantine conflicts, en
 
 ## Project notes
 
-An independent, AI-assisted prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
+An independent prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
